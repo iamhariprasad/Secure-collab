@@ -172,9 +172,7 @@ secure-collab/
 ---
 
 ## 👥 Collaborators
-
-- [@Ganugapati Sai Sowmya](https://github.com/GanugapatiSaiSowmya)
-- [@Lohitha212006](https://github.com/Lohitha212006)
+@iamhariprasad
 
 ---
 
